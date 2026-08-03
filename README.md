@@ -1,7 +1,7 @@
 <!-- Animated Header -->
 <div align="center">
 
-# Hi 👋, I'm Noor
+# Hi 👋, I'm Noor UL Ain 
 
 ### 💻 Full-Stack Developer | 🤖 AI Enthusiast | 🔒 Cybersecurity Learner
 
@@ -122,9 +122,10 @@
 
 ## 🌐 Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](YOUR_LINKEDIN_URL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](www.linkedin.com/in/bukhari-noorulain
 
-📧 YOUR_EMAIL
+)
+
 
 ---
 
