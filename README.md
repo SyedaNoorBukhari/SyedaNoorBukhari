@@ -82,8 +82,10 @@ I enjoy learning new technologies, contributing to projects, and continuously im
 
 ## 📫 Connect With Me
 
-- LinkedIn: *(Add your LinkedIn URL)*
-- Email: *(Add your professional email)*
+- LinkedIn: www.linkedin.com/in/bukhari-noorulain
+
+
+
 
 ---
 
